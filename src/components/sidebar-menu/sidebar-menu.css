@@ -1,0 +1,21 @@
+.sidebar-menu {
+  border: solid red 1px;
+  list-style-type: none;
+  /* Remove default list style */
+  padding: 0;
+  /* Remove padding */
+  margin: 0;
+  /* Remove margin */
+}
+
+.sidebar-menu li {
+  padding: 10px;
+  /* Add padding for each item */
+  cursor: pointer;
+  /* Change cursor to pointer */
+}
+
+.sidebar-menu li:hover {
+  background-color: #f0f0f0;
+  /* Add hover effect */
+}
